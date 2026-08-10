@@ -1,0 +1,12 @@
+path: REPLACE_WITH_ABSOLUTE_PATH_TO_DATASET_VIEW
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: adhesion
+  1: scar
+  2: spot
+  3: uneven
+  4: abnormal thickness
+  5: edge defect
